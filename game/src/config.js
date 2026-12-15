@@ -72,6 +72,8 @@ export const POINTS_WRONG = 5;
 export const HINTS_PER_LEVEL = 3;
 export const COMBO_STEP = 10;
 export const TIME_BONUS_PER_SECOND = 5;
+// How long a "+100" popup floats above a fresh find, in seconds.
+export const POPUP_AGE = 1.0;
 
 export function levelByIndex(index) {
   return LEVELS[index % LEVELS.length];

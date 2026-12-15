@@ -116,6 +116,7 @@ function runGame() {
     const button = input.takeButton();
     if (!button) return;
     sound.unlock();
+    sound.click();
     if (button === 'hint') {
       const events = world.useHint();
       if (events & EVENT_HINT) sound.hint();

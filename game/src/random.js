@@ -1,6 +1,8 @@
 // A tiny deterministic random source (mulberry32) so a level's scene —
 // star positions, firefly drift, grass tufts — is identical on every run
 // and in every screenshot, while still varying between levels by seed.
+// mulberry32 was chosen because it is short, seedable, and has no state
+// outside the closure: two runs with the same seed give the same sequence.
 export function createRandom(seed) {
   let state = seed >>> 0;
   return {

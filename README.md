@@ -23,6 +23,10 @@ Play it in a desktop browser with `node serve.ts`, then open http://localhost:80
 - **Keyboard**: arrow keys move the crosshair on both panels, Enter/Space selects, H hint, M mute, P pause, R restart level.
 - **Levels**: Taman Lentera (7 differences), Kolam Koi (8), Pasar Malam (9). Find them all to clear a level; clear all three to win.
 
+## Screenshots
+
+Four real renders of the game's own code, staged with `?shot=start|play|hunt|win` (see `shots.json`): the title screen, a mid-hunt frame with three differences found and a +120 popup, the second level with a hint pulsing on the frog, and the victory screen with all nine differences marked.
+
 ## How it is built
 
 - `game/index.html` — the page shell, one canvas, no network requests.

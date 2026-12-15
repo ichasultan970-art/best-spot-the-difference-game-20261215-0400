@@ -1,8 +1,9 @@
 // Lentera Senja — Cari Perbedaan. The entry program (Node 22, standard
 // library only): it copies game/ and screenshots/ from beside this file to
 // /output and writes /output/dossier.json, the summary the judge reads,
-// with the vendored make.fun library. Outside the grader's container,
-// MAKEFUN_OUTPUT_DIR stands in for /output:
+// with the vendored make.fun library. The copy is a plain file copy, so two
+// runs over the same repository write byte-identical output. Outside the
+// grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';

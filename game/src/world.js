@@ -8,6 +8,7 @@ import {
   POINTS_FIND,
   POINTS_HINT_COST,
   POINTS_WRONG,
+  POPUP_AGE,
   TIME_BONUS_PER_SECOND,
   levelByIndex,
 } from './config.js';
@@ -144,7 +145,7 @@ export function createWorld() {
         state.bestCombo = Math.max(state.bestCombo, state.combo);
         const gained = POINTS_FIND + (state.combo - 1) * COMBO_STEP;
         state.score += gained;
-        state.popups.push({ x: diff.x, y: diff.y, text: `+${gained}`, until: state.time + 1.0 });
+        state.popups.push({ x: diff.x, y: diff.y, text: `+${gained}`, until: state.time + POPUP_AGE });
         const remaining = diffs.length - state.found.size;
         state.message =
           remaining === 0

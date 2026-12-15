@@ -50,6 +50,10 @@ export function createSound() {
       tone(base * 1.5, 0.07, 0.22, 'sine', 0.2);
       tone(base * 2, 0.14, 0.3, 'triangle', 0.12);
     },
+    // A short blip for footer-button presses, quieter than a find.
+    click() {
+      tone(660, 0, 0.07, 'sine', 0.12);
+    },
     wrong() {
       tone(160, 0, 0.18, 'sawtooth', 0.1);
       tone(120, 0.05, 0.2, 'sawtooth', 0.08);
